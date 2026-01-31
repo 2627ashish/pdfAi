@@ -157,7 +157,7 @@ Relevant chunks are matched using keyword similarity
 
 Answer is generated using contextual prompt
 
-🚀 Features
+Features
 
 PDF Upload & Storage
 
